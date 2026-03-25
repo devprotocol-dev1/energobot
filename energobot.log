@@ -1,0 +1,117 @@
+2026-03-21 01:56:54,096 | INFO     | __main__ | Запуск polling...
+2026-03-21 01:56:54,218 | INFO     | database | База данных MySQL подключена
+2026-03-21 01:56:57,135 | INFO     | __main__ | Бот @besc_energy_bot запущен
+2026-03-21 01:56:57,135 | INFO     | aiogram.dispatcher | Start polling
+2026-03-21 01:56:57,232 | INFO     | aiogram.dispatcher | Run polling for bot @besc_energy_bot id=8542850335 - 'BESC Energy Service Bot'
+2026-03-21 01:57:59,699 | INFO     | aiogram.event | Update id=511595155 is handled. Duration 532 ms by bot id=8542850335
+2026-03-21 01:58:18,237 | INFO     | aiogram.event | Update id=511595156 is handled. Duration 532 ms by bot id=8542850335
+2026-03-21 01:58:24,472 | INFO     | aiogram.event | Update id=511595157 is handled. Duration 266 ms by bot id=8542850335
+2026-03-21 01:58:38,537 | INFO     | aiogram.event | Update id=511595158 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 01:58:58,800 | INFO     | aiogram.event | Update id=511595159 is handled. Duration 516 ms by bot id=8542850335
+2026-03-21 01:59:09,481 | INFO     | aiogram.event | Update id=511595160 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 01:59:20,831 | INFO     | aiogram.event | Update id=511595161 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:00:10,416 | INFO     | aiogram.event | Update id=511595162 is handled. Duration 500 ms by bot id=8542850335
+2026-03-21 02:00:19,923 | INFO     | aiogram.event | Update id=511595163 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:00:26,224 | INFO     | aiogram.event | Update id=511595164 is handled. Duration 313 ms by bot id=8542850335
+2026-03-21 02:00:30,611 | INFO     | aiogram.event | Update id=511595165 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:00:34,261 | INFO     | aiogram.event | Update id=511595166 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:00:46,737 | INFO     | aiogram.event | Update id=511595167 is handled. Duration 297 ms by bot id=8542850335
+2026-03-21 02:00:53,714 | INFO     | aiogram.event | Update id=511595168 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:02:11,562 | INFO     | aiogram.event | Update id=511595169 is handled. Duration 547 ms by bot id=8542850335
+2026-03-21 02:02:22,142 | INFO     | aiogram.event | Update id=511595170 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:02:26,390 | INFO     | aiogram.event | Update id=511595171 is handled. Duration 297 ms by bot id=8542850335
+2026-03-21 02:02:44,034 | INFO     | aiogram.event | Update id=511595172 is handled. Duration 467 ms by bot id=8542850335
+2026-03-21 02:02:46,899 | INFO     | aiogram.event | Update id=511595173 is handled. Duration 360 ms by bot id=8542850335
+2026-03-21 02:02:53,220 | INFO     | aiogram.event | Update id=511595174 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 02:03:06,750 | INFO     | aiogram.event | Update id=511595175 is handled. Duration 141 ms by bot id=8542850335
+2026-03-21 02:03:27,825 | INFO     | aiogram.event | Update id=511595176 is handled. Duration 577 ms by bot id=8542850335
+2026-03-21 02:03:31,491 | INFO     | aiogram.event | Update id=511595177 is handled. Duration 282 ms by bot id=8542850335
+2026-03-21 02:03:53,547 | INFO     | aiogram.event | Update id=511595178 is handled. Duration 545 ms by bot id=8542850335
+2026-03-21 02:04:52,581 | INFO     | aiogram.event | Update id=511595179 is handled. Duration 530 ms by bot id=8542850335
+2026-03-21 02:04:57,704 | INFO     | aiogram.event | Update id=511595180 is handled. Duration 375 ms by bot id=8542850335
+2026-03-21 02:06:24,530 | INFO     | aiogram.event | Update id=511595181 is handled. Duration 500 ms by bot id=8542850335
+2026-03-21 02:06:30,630 | INFO     | aiogram.event | Update id=511595182 is handled. Duration 264 ms by bot id=8542850335
+2026-03-21 02:06:33,034 | INFO     | aiogram.event | Update id=511595183 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:07:02,643 | INFO     | aiogram.event | Update id=511595184 is handled. Duration 547 ms by bot id=8542850335
+2026-03-21 02:07:05,464 | INFO     | aiogram.event | Update id=511595185 is handled. Duration 297 ms by bot id=8542850335
+2026-03-21 02:07:08,245 | INFO     | aiogram.event | Update id=511595186 is handled. Duration 329 ms by bot id=8542850335
+2026-03-21 02:07:14,564 | INFO     | aiogram.event | Update id=511595187 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 02:07:28,890 | INFO     | aiogram.event | Update id=511595188 is handled. Duration 172 ms by bot id=8542850335
+2026-03-21 02:07:30,875 | INFO     | aiogram.event | Update id=511595189 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 02:10:32,110 | INFO     | aiogram.event | Update id=511595190 is handled. Duration 516 ms by bot id=8542850335
+2026-03-21 02:10:34,690 | INFO     | aiogram.event | Update id=511595191 is handled. Duration 282 ms by bot id=8542850335
+2026-03-21 02:10:44,518 | INFO     | aiogram.event | Update id=511595192 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:10:58,161 | INFO     | aiogram.event | Update id=511595193 is handled. Duration 264 ms by bot id=8542850335
+2026-03-21 02:18:11,145 | INFO     | aiogram.event | Update id=511595194 is handled. Duration 484 ms by bot id=8542850335
+2026-03-21 02:18:12,854 | INFO     | aiogram.event | Update id=511595195 is handled. Duration 234 ms by bot id=8542850335
+2026-03-21 02:18:24,522 | INFO     | aiogram.event | Update id=511595196 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 02:18:28,682 | INFO     | aiogram.event | Update id=511595197 is handled. Duration 233 ms by bot id=8542850335
+2026-03-21 02:19:11,155 | INFO     | aiogram.event | Update id=511595198 is handled. Duration 515 ms by bot id=8542850335
+2026-03-21 02:19:13,162 | INFO     | aiogram.event | Update id=511595199 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 02:19:14,842 | INFO     | aiogram.event | Update id=511595200 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:19:18,844 | INFO     | aiogram.event | Update id=511595201 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 02:23:40,817 | INFO     | aiogram.event | Update id=511595202 is handled. Duration 532 ms by bot id=8542850335
+2026-03-21 02:23:51,559 | INFO     | aiogram.event | Update id=511595203 is handled. Duration 296 ms by bot id=8542850335
+2026-03-21 02:23:54,219 | INFO     | aiogram.event | Update id=511595204 is handled. Duration 264 ms by bot id=8542850335
+2026-03-21 02:23:58,586 | INFO     | aiogram.event | Update id=511595205 is handled. Duration 264 ms by bot id=8542850335
+2026-03-21 02:24:00,660 | INFO     | aiogram.event | Update id=511595206 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:24:05,958 | INFO     | aiogram.event | Update id=511595207 is handled. Duration 311 ms by bot id=8542850335
+2026-03-21 02:24:09,279 | INFO     | aiogram.event | Update id=511595208 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 02:24:18,936 | INFO     | aiogram.event | Update id=511595209 is handled. Duration 327 ms by bot id=8542850335
+2026-03-21 02:24:21,701 | INFO     | aiogram.event | Update id=511595210 is handled. Duration 282 ms by bot id=8542850335
+2026-03-21 02:24:37,856 | INFO     | aiogram.event | Update id=511595211 is handled. Duration 453 ms by bot id=8542850335
+2026-03-21 02:24:40,462 | INFO     | aiogram.event | Update id=511595212 is handled. Duration 233 ms by bot id=8542850335
+2026-03-21 02:25:02,835 | INFO     | aiogram.event | Update id=511595213 is handled. Duration 436 ms by bot id=8542850335
+2026-03-21 02:25:06,486 | INFO     | aiogram.event | Update id=511595214 is handled. Duration 234 ms by bot id=8542850335
+2026-03-21 02:25:24,671 | INFO     | aiogram.event | Update id=511595215 is handled. Duration 421 ms by bot id=8542850335
+2026-03-21 02:25:26,373 | INFO     | aiogram.event | Update id=511595216 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 02:25:39,557 | INFO     | aiogram.event | Update id=511595217 is handled. Duration 296 ms by bot id=8542850335
+2026-03-21 02:25:40,951 | INFO     | aiogram.event | Update id=511595218 is handled. Duration 203 ms by bot id=8542850335
+2026-03-21 02:25:43,606 | INFO     | aiogram.event | Update id=511595219 is handled. Duration 234 ms by bot id=8542850335
+2026-03-21 02:25:47,201 | INFO     | aiogram.event | Update id=511595220 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 02:25:49,908 | INFO     | aiogram.event | Update id=511595221 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 15:52:35,676 | INFO     | __main__ | Запуск polling...
+2026-03-21 15:52:35,728 | INFO     | database | База данных MySQL подключена
+2026-03-21 15:52:36,016 | INFO     | __main__ | Бот @besc_energy_bot запущен
+2026-03-21 15:52:36,016 | INFO     | aiogram.dispatcher | Start polling
+2026-03-21 15:52:36,113 | INFO     | aiogram.dispatcher | Run polling for bot @besc_energy_bot id=8542850335 - 'БЭСК ИнфоБот'
+2026-03-21 15:52:56,479 | INFO     | aiogram.event | Update id=511595238 is handled. Duration 483 ms by bot id=8542850335
+2026-03-21 15:53:11,410 | INFO     | aiogram.event | Update id=511595239 is handled. Duration 235 ms by bot id=8542850335
+2026-03-21 15:53:13,112 | INFO     | aiogram.event | Update id=511595240 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 15:53:14,645 | INFO     | aiogram.event | Update id=511595241 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 15:53:18,204 | INFO     | aiogram.event | Update id=511595242 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 15:53:22,380 | INFO     | aiogram.event | Update id=511595243 is handled. Duration 391 ms by bot id=8542850335
+2026-03-21 15:53:41,968 | INFO     | aiogram.event | Update id=511595244 is handled. Duration 436 ms by bot id=8542850335
+2026-03-21 15:53:44,758 | INFO     | aiogram.event | Update id=511595245 is handled. Duration 233 ms by bot id=8542850335
+2026-03-21 15:53:46,474 | INFO     | aiogram.event | Update id=511595246 is handled. Duration 436 ms by bot id=8542850335
+2026-03-21 15:53:48,342 | INFO     | aiogram.event | Update id=511595247 is handled. Duration 264 ms by bot id=8542850335
+2026-03-21 15:53:50,463 | INFO     | aiogram.event | Update id=511595248 is handled. Duration 233 ms by bot id=8542850335
+2026-03-21 15:53:52,904 | INFO     | aiogram.event | Update id=511595249 is handled. Duration 235 ms by bot id=8542850335
+2026-03-21 15:53:56,308 | INFO     | aiogram.event | Update id=511595250 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 15:53:58,128 | INFO     | aiogram.event | Update id=511595251 is handled. Duration 266 ms by bot id=8542850335
+2026-03-21 15:54:03,504 | INFO     | aiogram.event | Update id=511595252 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 15:54:04,968 | INFO     | aiogram.event | Update id=511595253 is handled. Duration 233 ms by bot id=8542850335
+2026-03-21 16:07:12,794 | INFO     | aiogram.event | Update id=511595254 is handled. Duration 436 ms by bot id=8542850335
+2026-03-21 16:07:15,114 | INFO     | aiogram.event | Update id=511595255 is handled. Duration 438 ms by bot id=8542850335
+2026-03-21 16:07:16,940 | INFO     | aiogram.event | Update id=511595256 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 16:07:23,181 | INFO     | aiogram.event | Update id=511595257 is handled. Duration 233 ms by bot id=8542850335
+2026-03-21 16:07:26,140 | INFO     | aiogram.event | Update id=511595258 is handled. Duration 234 ms by bot id=8542850335
+2026-03-21 16:07:29,084 | INFO     | aiogram.event | Update id=511595259 is handled. Duration 421 ms by bot id=8542850335
+2026-03-21 16:07:31,882 | INFO     | aiogram.event | Update id=511595260 is handled. Duration 234 ms by bot id=8542850335
+2026-03-21 16:07:34,618 | INFO     | aiogram.event | Update id=511595261 is handled. Duration 234 ms by bot id=8542850335
+2026-03-21 16:07:38,923 | INFO     | aiogram.event | Update id=511595262 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 16:07:44,860 | INFO     | aiogram.event | Update id=511595263 is handled. Duration 313 ms by bot id=8542850335
+2026-03-21 16:07:46,277 | INFO     | aiogram.event | Update id=511595264 is handled. Duration 219 ms by bot id=8542850335
+2026-03-21 16:08:02,274 | INFO     | aiogram.event | Update id=511595265 is handled. Duration 671 ms by bot id=8542850335
+2026-03-21 16:08:09,988 | INFO     | aiogram.event | Update id=511595266 is handled. Duration 250 ms by bot id=8542850335
+2026-03-21 16:08:11,507 | INFO     | aiogram.event | Update id=511595267 is handled. Duration 359 ms by bot id=8542850335
+2026-03-21 16:08:13,406 | INFO     | aiogram.event | Update id=511595268 is handled. Duration 265 ms by bot id=8542850335
+2026-03-21 16:08:22,965 | INFO     | aiogram.event | Update id=511595269 is handled. Duration 264 ms by bot id=8542850335
+2026-03-21 16:08:27,293 | INFO     | aiogram.event | Update id=511595270 is handled. Duration 265 ms by bot id=8542850335
+2026-03-21 16:08:32,658 | INFO     | aiogram.event | Update id=511595271 is handled. Duration 280 ms by bot id=8542850335
+2026-03-21 16:08:37,158 | INFO     | aiogram.event | Update id=511595272 is handled. Duration 313 ms by bot id=8542850335
+2026-03-21 16:08:59,349 | INFO     | aiogram.event | Update id=511595273 is handled. Duration 438 ms by bot id=8542850335
+2026-03-21 16:09:03,229 | INFO     | aiogram.event | Update id=511595274 is handled. Duration 297 ms by bot id=8542850335
+2026-03-21 16:13:02,881 | INFO     | aiogram.dispatcher | Polling stopped
+2026-03-21 16:13:02,881 | INFO     | __main__ | Бот остановлен, соединение с БД закрыто
+2026-03-21 16:13:03,139 | INFO     | aiogram.dispatcher | Polling stopped for bot @besc_energy_bot id=8542850335 - 'БЭСК ИнфоБот'
